@@ -12,7 +12,7 @@ import (
 	"net/url"
 	"sync"
 
-	"github.com/zehuamama/balancer/balancer"
+	"github.com/fastvpn888/balancer/balancer"
 )
 
 var (

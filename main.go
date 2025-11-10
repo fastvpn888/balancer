@@ -9,8 +9,8 @@ import (
 	"net/http"
 	"strconv"
 
+	"github.com/fastvpn888/balancer/proxy"
 	"github.com/gorilla/mux"
-	"github.com/zehuamama/balancer/proxy"
 )
 
 func main() {
